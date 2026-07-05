@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59724190433",
+    "project_id": "event-pass-dev",
+    "storage_bucket": "event-pass-dev.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59724190433:android:94eeeb5ea9fe5b46385da0",
+        "android_client_info": {
+          "package_name": "com.example.event_pass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpYue0meC-ZPKJ6dtzTaYPacKWeOpZ53Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
