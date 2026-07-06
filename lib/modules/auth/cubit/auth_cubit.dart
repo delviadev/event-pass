@@ -41,19 +41,19 @@ class AuthCubit extends Cubit<AuthState> {
     final firebaseUser = _repository.currentUser;
 
     if (firebaseUser == null) {
-      emit(const AuthInitial());
+      emit(const AuthUnauthenticated());
       return;
     }
 
     try {
       final user = await _repository.getUserProfile(firebaseUser.uid);
       if (user == null) {
-        emit(const AuthInitial());
+        emit(const AuthUnauthenticated());
         return;
       }
       emit(AuthSuccess(user));
     } catch (e) {
-      emit(const AuthInitial());
+      emit(const AuthUnauthenticated());
     }
   }
 }
